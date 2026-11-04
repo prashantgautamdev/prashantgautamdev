@@ -8,7 +8,7 @@ Email Me 👉 ✉️ **goluji8812@gmail.com** For Collaboration/Project or Anyth
 - 👯 **I’m looking to collaborate on:** Enter your project name and info
 - 🤔 **I’m looking for help with:** Your project here
 - 💬 **Ask me about:** Collaboration, 
-- 📫 **How to reach me:** prashantvk8177@gmail.com
+- 📫 **How to reach me:**goluji8812@gmail.com
 - 😄 **Pronouns:** Prashant Gautam
 - ⚡ **Fun fact:** I Love coding and coding Love Me
 
