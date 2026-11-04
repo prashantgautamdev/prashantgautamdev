@@ -1,7 +1,7 @@
 # 💫 Hi 👋, I'm Prashant Gautam
 **A passionate Data scientist || python programar || Prashant gautam from India**
 
-Email Me 👉 ✉️ **prashantvk8177@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+Email Me 👉 ✉️ **goluji8812@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
 - 🔭 **I’m currently working on:** Enter your project info here
 - 🌱 **I’m currently learning:** Data science
